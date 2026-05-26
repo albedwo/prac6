@@ -36,11 +36,11 @@
                                     </tr>
                                 </thead>
                                 <tbody>
-                                 @foreach($student)
+                                 @foreach($students as $student)
                                     <tr>
-                                        <td>Matthew Bartolomeo</td>
-                                        <td>matthewbartolomeo@sample.com</td>
-                                        <td>25</td>
+                                        <td>{{ $student->name }}</td>
+                                        <td>{{ $student->email }}</td>
+                                        <td>{{ $student->age }}</td>
                                         <td>
                                             <a href="{{ route('student.edit', $student->id) }}" class="btn btn-sm btn-primary">Edit</a>
                                             <form action="{{ route('student.destroy', $student->id) }}" method="POST" style="display: inline;">
