@@ -31,7 +31,7 @@
                                     <tr>
                                         <th>Name</th>
                                         <th>Email</th>
-                                        <th>Age</th>
+                                        <th>Course</th>
                                         <th>Action</th>
                                     </tr>
                                 </thead>
@@ -40,7 +40,7 @@
                                     <tr>
                                         <td>{{ $student->name }}</td>
                                         <td>{{ $student->email }}</td>
-                                        <td>{{ $student->age }}</td>
+                                        <td>{{ $student->course }}</td>
                                         <td>
                                             <a href="{{ route('student.edit', $student->id) }}" class="btn btn-sm btn-primary">Edit</a>
                                             <form action="{{ route('student.destroy', $student->id) }}" method="POST" style="display: inline;">
