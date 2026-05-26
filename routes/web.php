@@ -18,7 +18,10 @@ Route::middleware('auth')->group(function () {
     //student management
     Route::get('student', [\App\Http\Controllers\studentmngtController::class, 'index'])->name('student.index');
     route::get('student/create', [\App\Http\Controllers\studentmngtController::class, 'create'])->name('student.create');
-
+    route::post('student', [\App\Http\Controllers\studentmngtController::class, 'store'])->name('student.store');
+    route::get('student/{id}/edit', [\App\Http\Controllers\studentmngtController::class, 'edit'])->name('student.edit');
+    route::put('student/{id}', [\App\Http\Controllers\studentmngtController::class, 'update'])->name('student.update');
+    route::delete('student/{id}', [\App\Http\Controllers\studentmngtController::class, 'destroy'])->name('student.destroy');
     Route::get('profile', [\App\Http\Controllers\ProfileController::class, 'show'])->name('profile.show');
     Route::put('profile', [\App\Http\Controllers\ProfileController::class, 'update'])->name('profile.update');
 });
